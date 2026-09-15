@@ -38,3 +38,40 @@
   .hero-inner{padding:35px 0 52px}
   .hero-symbol{opacity:.07}
 }
+
+/* Home hero polish: restrained accent, editorial positioning label, and engineering symbols. */
+:root{--green:#4CAF76}
+.hero-copy .hero-role{color:#4CAF76;text-shadow:none}
+.hero-copy .hero-lead{font-size:clamp(12px,1.2vw,14px);line-height:1.4;letter-spacing:.15em;text-transform:uppercase;font-weight:500;color:#c8c6bf;max-width:none}
+.hero-copy .hero-body{max-width:660px;font-size:15px;line-height:1.6;color:#999793}
+.hero-symbol{color:#eee;opacity:.1}
+.hero-symbol .symbol-mark{display:grid;place-items:center;min-width:28px;min-height:28px}
+.hero-symbol .symbol-mark svg{display:block;width:34px;height:34px}
+.hero-symbol.react{left:8%;top:24%;font-size:34px}
+.hero-symbol.javascript{left:19%;top:66%;font-size:12px}
+.hero-symbol.node{right:13%;top:22%;font-size:12px}
+.hero-symbol.python{left:10%;top:47%;font-size:12px}
+.hero-symbol.java{right:27%;bottom:11%;font-size:12px}
+.hero-symbol.sql{right:7%;top:54%;font-size:12px}
+.hero-symbol.git{left:28%;bottom:9%;font-size:25px}
+.hero-symbol.code{left:23%;top:31%}
+.hero-symbol.settings{right:23%;top:33%}
+.hero-symbol.lock{right:11%;bottom:22%}
+.hero-symbol.server{left:7%;bottom:18%}
+.hero-symbol.bug{right:30%;bottom:7%}
+.hero-symbol.branch{left:37%;top:18%}
+.hero-symbol.browser{right:5%;top:38%}
+@media(max-width:800px){
+  .hero-copy .hero-lead{font-size:12px;letter-spacing:.12em;line-height:1.5;max-width:360px}
+  .hero-copy .hero-body{max-width:360px;font-size:14px}
+  .hero-symbol:nth-child(n+9){display:none}
+  .hero-symbol{opacity:.07}
+  .hero-symbol.react{left:5%;top:22%}
+  .hero-symbol.javascript{left:10%;top:70%}
+  .hero-symbol.node{right:6%;top:25%}
+  .hero-symbol.python{left:4%;top:49%}
+  .hero-symbol.java{right:20%;bottom:10%}
+  .hero-symbol.sql{right:4%;top:58%}
+  .hero-symbol.git{left:29%;bottom:7%}
+  .hero-symbol.code{left:10%;top:33%}
+}
