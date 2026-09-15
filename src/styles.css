@@ -9,3 +9,32 @@
 /* Centered first viewport and reference-style floating header. */
 .nav{position:relative;margin-top:26px;height:72px;width:min(88vw,1360px);padding:0 12px 0 28px;border:1px solid rgba(255,255,255,.08);border-radius:999px;background:#111;box-shadow:0 12px 32px rgba(0,0,0,.14);grid-template-columns:1fr auto 1fr;z-index:4}.nav-links{position:relative;gap:5px;padding:5px;font-size:13px}.nav-links a{position:relative;z-index:1;padding:9px 15px;color:#9c9b97}.nav-links a.active{color:#f3f0e9}.nav-links a.active:after{bottom:3px;left:15px;right:15px;background:#f3f0e9;opacity:.75}.nav-highlight{position:absolute;top:4px;bottom:4px;left:0;width:0;border-radius:999px;background:rgba(255,255,255,.09);box-shadow:inset 0 1px rgba(255,255,255,.06),0 3px 12px rgba(0,0,0,.18);pointer-events:none;opacity:0}.nav-cta{min-height:42px;padding-inline:20px;font-size:12px;background:var(--white);color:#111;border-color:var(--white)}.nav-cta:hover{background:#d8d5ce;color:#111}.hero{display:block;min-height:660px;border-bottom:1px solid var(--line);padding:0}.hero-inner{width:min(900px,100%);margin:0 auto;padding:44px 0 56px;text-align:center}.hero-status{display:flex;justify-content:center}.availability-badge{display:inline-flex;align-items:center;gap:9px;padding:8px 14px;border:1px solid rgba(255,255,255,.1);border-radius:999px;background:#111;color:#d3d0c9;font-size:12px}.availability-badge i{width:7px;height:7px;border-radius:50%;background:var(--green);box-shadow:0 0 0 4px rgba(115,224,164,.08)}.hero-photo{width:152px;height:152px;margin:38px auto 28px;border:2px solid #aaa;border-radius:50%;background:radial-gradient(circle at 45% 32%,#4b4b48 0,#242421 30%,#0d0d0c 74%);box-shadow:0 0 0 8px rgba(255,255,255,.025),inset 0 0 25px rgba(0,0,0,.7);transform-style:preserve-3d;will-change:transform,opacity}.hero-copy{display:flex;align-items:center;padding:0;flex-direction:column}.hero-copy .eyebrow{font-size:11px}.hero h1{font-size:clamp(3.2rem,5.4vw,5rem);margin:10px 0 10px;letter-spacing:-.085em}.hero-role{font-size:clamp(1.6rem,3vw,2.25rem);line-height:1.08;letter-spacing:-.06em;color:#c8c5be;margin:0 0 7px}.hero-lead{font-size:clamp(1.25rem,2.2vw,1.65rem);line-height:1.2;color:#f0ede7;margin:0 0 18px}.hero-body{max-width:700px;font-size:15px;line-height:1.65;color:#999793;margin:0}.hero-copy .button-row{margin:25px 0 18px}.hero-copy .availability{font-size:12px}.hero-copy .availability b{color:#bdbab3}.hero-portrait{display:none}.portrait-note{display:none}.hero .button-row{justify-content:center}.hero + .section{padding-top:66px}
 @media(max-width:800px){.nav{margin-top:14px;height:62px;width:90vw;padding:0 13px 0 18px}.nav-links{top:67px}.nav-links a{padding:14px 12px}.nav-highlight{display:none}.hero{min-height:0}.hero-inner{padding:43px 0 55px}.hero-photo{width:112px;height:112px;margin:28px auto 24px}.hero h1{font-size:clamp(3rem,14vw,4.6rem);margin:8px 0}.hero-role{font-size:clamp(1.55rem,7vw,2rem)}.hero-lead{font-size:1.35rem;max-width:340px}.hero-body{font-size:14px;max-width:360px}.hero-copy .button-row{margin-top:23px}.hero-copy .availability{font-size:11px}.hero + .section{padding-top:56px}}
+
+/* Landing-page refinements: compact nav, background symbols, and hero controls. */
+.nav{width:min(80vw,1240px);padding-left:24px;padding-right:12px}
+.nav-links{min-width:0;justify-content:center}
+.hero{position:relative;overflow:hidden}
+.hero-inner{position:relative;z-index:1}
+.hero-symbols{position:absolute;inset:0;pointer-events:none;overflow:hidden;z-index:0}
+.hero-symbol{position:absolute;display:block;pointer-events:none;color:#eee;opacity:.1;will-change:transform}
+.symbol-mark{display:block;font-family:var(--mono);font-size:11px;letter-spacing:-.08em;text-transform:none}
+.hero-symbol.react{left:10%;top:27%;font-family:Arial;font-size:30px}
+.hero-symbol.javascript{left:21%;top:69%}
+.hero-symbol.node{right:16%;top:25%}
+.hero-symbol.python{left:15%;top:49%}
+.hero-symbol.sql{right:9%;top:56%}
+.hero-symbol.java{right:23%;bottom:13%}
+.hero-symbol.git{left:31%;bottom:10%;font-family:Arial;font-size:24px}
+.hero-copy .hero-role{font-family:Manrope,Arial,sans-serif;font-weight:700}
+.hero-copy .hero-lead{font-weight:500}
+.cv-button:disabled{cursor:not-allowed;opacity:.65}
+@media(max-width:800px){
+  .nav{width:calc(100% - 28px);margin-top:14px;padding:0 8px 0 16px;display:flex;gap:6px}
+  .nav-links{display:flex;position:relative;top:auto;left:auto;right:auto;flex:1;min-width:0;gap:0;overflow-x:auto;justify-content:flex-start;align-items:center;flex-direction:row;scrollbar-width:none;background:transparent;border:0;padding:4px 0;z-index:auto}
+  .nav-links::-webkit-scrollbar{display:none}
+  .nav-links a{font-size:10px;padding:8px 6px;white-space:nowrap}
+  .nav-links a.active:after{display:block;bottom:1px;left:6px;right:6px}
+  .nav-cta{display:inline-flex;flex:0 0 auto;min-height:34px;padding:0 10px;font-size:10px}
+  .hero-inner{padding:35px 0 52px}
+  .hero-symbol{opacity:.07}
+}
