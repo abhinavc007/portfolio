@@ -103,3 +103,29 @@
   .hero-symbol.git{left:29%;bottom:7%}
   .hero-symbol.code{left:10%;top:33%}
 }
+
+
+/* Home interaction polish: compact capsule spacing and shared accent states. */
+:root{--accent-green:#4CAF76;--green:var(--accent-green)}
+.nav{width:min(74vw,1140px);display:flex;grid-template-columns:none;justify-content:center;gap:clamp(70px,6vw,100px);padding-inline:28px}
+.brand{transition:color .22s ease}
+.brand:hover{color:var(--accent-green)}
+.nav-links{gap:8px}
+.nav-links a{transition:color .22s ease}
+.nav-links a:hover,.nav-links a.active{color:var(--accent-green)}
+.nav-links a.active:after{background:var(--accent-green)}
+.nav-highlight{background:rgba(255,255,255,.08)}
+.nav-cta:hover{color:#111}
+.nav-cta:hover svg{color:var(--accent-green)}
+.hero-copy .hero-role{color:var(--accent-green)}
+.hero .solid-btn:hover svg{color:var(--accent-green)}
+.hero .ghost-btn:hover{background:#171717;color:var(--accent-green);border-color:var(--accent-green)}
+.hero-social .social-links a{transition:color .22s ease,transform .22s ease}
+.hero-social .social-links a:hover{color:var(--accent-green)}
+.nav a:focus-visible,.hero a:focus-visible,.hero button:focus-visible{outline:2px solid var(--accent-green);outline-offset:4px}
+@media(max-width:800px){
+  .nav{width:calc(100% - 28px);justify-content:flex-start;gap:6px;padding:0 8px 0 16px}
+  .nav-links{gap:0}
+  .nav-links a:hover,.nav-links a.active{color:var(--accent-green)}
+  .nav-cta{flex:0 0 auto}
+}
