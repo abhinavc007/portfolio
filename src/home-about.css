@@ -1,0 +1,61 @@
+@import url('https://fonts.googleapis.com/css2?family=Anton&display=swap');
+
+.home-portrait {
+  background: #090909;
+  color: var(--white);
+  padding: clamp(64px, 9vw, 150px) 0 clamp(72px, 8vw, 120px);
+  overflow: clip;
+  text-align: center;
+}
+.home-portrait .portrait-stage { position: relative; isolation: isolate; }
+.home-portrait .portrait-stage::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  pointer-events: none;
+  background: radial-gradient(ellipse 35% 43% at 46% 39%, #202020 0%, #121212 38%, transparent 100%);
+}
+.home-portrait h2 {
+  position: absolute;
+  inset: 14% 4.5% auto;
+  margin: 0;
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  font: 900 clamp(4rem, 23vw, 42rem)/1 Anton, Impact, 'Arial Narrow', sans-serif;
+  letter-spacing: -.045em;
+}
+.home-portrait h2 span:first-child { letter-spacing: -.035em; transform: scaleX(.76); transform-origin: left center; }
+.home-portrait h2 span:last-child { transform: scaleX(1.2); transform-origin: right center; }
+.home-portrait .portrait-subject {
+  position: relative;
+  width: min(48vw, 650px);
+  margin-inline: auto;
+  mask-image: linear-gradient(black 70%, transparent 100%);
+  touch-action: pan-y pinch-zoom;
+}
+.home-portrait img { display: block; width: 100%; height: auto; filter: grayscale(1) contrast(1.08) brightness(1.04) drop-shadow(-2px -1px 3px rgba(67, 113, 91, .18)); }
+.home-portrait .portrait-subject::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  background: linear-gradient(135deg, rgba(255,255,255,.10), transparent 47%, rgba(0,0,0,.14) 100%);
+  mask: url('/images/portrait.png') center / 100% 100% no-repeat;
+  mix-blend-mode: soft-light;
+}
+.home-portrait canvas { position: absolute; inset: 0; width: 100%; height: 100%; pointer-events: none; }
+.home-portrait .portrait-intro { padding-inline: 20px; font-family: Manrope, sans-serif; }
+.home-portrait .portrait-intro p { max-width: 64ch; margin: 14px auto 0; color: var(--soft); font-size: clamp(.94rem, 1.2vw, 1.1rem); line-height: 1.65; }
+.home-portrait .portrait-intro p:first-child { max-width: 44ch; margin-top: 0; color: var(--white); font-weight: 600; font-size: clamp(1.2rem, 2vw, 2rem); line-height: 1.35; }
+.home-portrait .portrait-intro a { display: inline-flex; gap: .4em; margin-top: 22px; align-items: center; color: var(--green); font-weight: 700; }
+.home-portrait .portrait-intro a span { transition: transform .2s ease; }
+@media (prefers-reduced-motion: no-preference) {
+  .home-portrait .portrait-intro a:is(:hover, :focus-visible) span { transform: translate(2px,-2px); }
+}
+@media (max-width: 600px) {
+  .home-portrait h2 span:first-child { transform: scaleX(.67); }
+  .home-portrait .portrait-subject { width: 61vw; }
+  .home-portrait .portrait-break { display: none; }
+}
